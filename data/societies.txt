@@ -1,0 +1,58 @@
+ 1|NUST Archery Club|Archery-Arrow-01
+2|NUST Skill Development Club|Skill-Cedar-02
+3|NUST Bio Reach Society|Bio-Maple-03
+4|NUST Agriculture Society|Agriculture-River-04
+5|NUST Food Club|Food-Falcon-05
+6|NUST Leadership Society|Leadership-Harbor-06
+7|NUST Water Sports Club|Water-Meadow-07
+8|NUST Debating Society|Debating-Comet-08
+9|NUST Quiz Club|Quiz-Lantern-09
+10|NUST Interdisciplinary Club|Interdiscipl-Summit-10
+11|NUST Consultancy Group|Consultancy-Clover-11
+12|NUST Music Society|Music-Orbit-12
+13|NUST Economics Society|Economics-Pebble-13
+14|NUST Media Club|Media-Beacon-14
+15|NUST Dramatics Club|Dramatics-Coral-15
+16|Women of Impact at NUST (WIN)|Women-Willow-16
+17|NUST Society of Legal Excellence (NSLE)|Society-Breeze-17
+18|NUST Thought and Knowledge Club (NTKC)|Thought-Canvas-18
+19|NUST Fine Arts Club|Fine-Nova-19
+20|NUST Stray Animal Club|Stray-Garden-20
+21|NUST Green Wheels Club|Green-Juniper-21
+22|NUST Technical Amusement Club (NTAC-IGIS)|Technical-Robin-22
+23|NUST Adventure Club (IESE)|Adventure-Saffron-23
+24|NUST Bazm-e-Pakistan (NICE)|Bazm-Mosaic-24
+25|NUST Environment Club (IESE)|Environment-Amber-25
+26|NUST Book Club|Book-Brook-26
+27|NUST Materials Society|Materials-Silver-27
+28|NUST Digital Club|Digital-Acorn-28
+29|NUST Science Society|Science-Sierra-29
+30|NUST Literary Circle|Literary-Dawn-30
+31|American Institute of Chemical Engineers – AIChE|American-Spark-31
+32|NUST Fitness Club|Fitness-Finch-32
+33|NUST Excursion Club|Excursion-Planet-33
+34|NUST Entrepreneurs Club|Entrepreneur-Tundra-34
+35|NUST Hack Club|Hack-Otter-35
+36|NUST IEEE Club|IEEE-Sage-36
+37|NUST Game Development Club|Game-Solstice-37
+38|NUST Paragliding Club|Paragliding-Laurel-38
+39|NUST Robotics Club|Robotics-Sky-39
+40|NUST IMechE|IMechE-Birch-40
+41|NUST Social Values Society|Social-Quartz-41
+42|American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE)|American-Echo-42
+43|NUST Biomedics Club|Biomedics-Olive-43
+44|American Institute of Aeronautics and Astronautics (AIAA)|American-Mountain-44
+45|ASME NUST Chapter|ASME-Pearl-45
+46|Royal Aeronautical Society – RAeS NUST Chapter|Royal-Frost-46
+47|NUST Physics and Astronomy Society|Physics-Raven-47
+48|NUST Trekking Club|Trekking-Forest-48
+49|NUST Chess Club|Chess-Cosmos-49
+50|American Chemical Society (ACS)|American-Pine-50
+51|NUST Math Nexus (NMX)|Math-Valley-51
+52|NUST International Club (QA & NIO Directorate)|Internationa-Meteor-52
+53|NUST Student Representative Council (NSRC) (Student Affairs Directorate)|Student-Indigo-53
+54|NUST Community Service Club (JSPPL)|Community-Fern-54
+55|NUST Public Administration Society (JSPPL)|Public-Marble-55
+56|NUST Chronicle of Times (CIPS)|Chronicle-Delta-56
+57|NUST Energy Society (USPCAS-E)|Energy-Sunrise-57
+

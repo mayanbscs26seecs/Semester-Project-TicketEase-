@@ -1,0 +1,11 @@
+==============================
+       TICKEASE E-TICKET
+==============================
+Ticket code : TE-2026-8042
+Event       : Open Mic Night
+Society     : NUST Music Society
+Date        : 2026-12-22 18:00
+Venue       : Student Center Lawn
+Holder      : Humail Abaas (585269)
+Admits      : 10
+==============================

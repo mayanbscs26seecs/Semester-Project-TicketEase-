@@ -1,0 +1,4 @@
+1|Hackathon Kickoff|NUST Hack Club|Tech|2026-12-20 10:00|SEECS Auditorium|300|120|0
+2|Open Mic Night|NUST Music Society|Music|2026-12-22 18:00|Student Center Lawn|200|80|21
+3|Inter-School Chess Open|NUST Chess Club|Sports|2026-12-27 09:30|SNS Hall|100|60|0
+4|Startup Pitch Seminar|NUST Entrepreneurs Club|Seminar|2026-12-29 14:00|SEECS Seminar Hall|0|150|0

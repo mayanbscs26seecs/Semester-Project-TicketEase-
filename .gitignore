@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+tickease
+
+# Python cache & environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Temporary & system files
+.DS_Store
+*.tmp
